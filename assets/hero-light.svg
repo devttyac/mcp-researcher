@@ -1,88 +1,165 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-labelledby="hero-light-title hero-light-desc">
-  <title id="hero-light-title">MCP Researcher Overview (Light Theme)</title>
-  <desc id="hero-light-desc">Hero banner illustrating MCP Researcher scanning 7 MCP directories, ranking servers on a 0 to 100 quality scale, producing interactive offline HTML dashboards, and preserving persistent rule memory across runs.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-labelledby="hero-light-title hero-light-desc">
+  <title id="hero-light-title">MCP Researcher Horizontal Convergence Funnel (Light Theme)</title>
+  <desc id="hero-light-desc">Seven curated MCP directories (MCP Official, Awesome MCP, Smithery, Glama, PulseMCP, optional Exa, and mcpservers.org) flow into deduplication and 0 to 100 weighted quality scoring (Stars 40, Fresh 30, Installs 20, Health 10) to generate a self-contained Digest or Deep-Dive offline HTML report with zero CDN dependencies, Canvas 2D charts, and a MOC.md index.</desc>
   <defs>
-    <pattern id="dotGridLight" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#475569" fill-opacity="0.06"/>
-    </pattern>
-    <linearGradient id="accentBarLight" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0F766E"/>
-      <stop offset="100%" stop-color="#4F46E5"/>
+    <linearGradient id="accentTopLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#047857"/>
     </linearGradient>
+    <style>
+      .flow-pulse {
+        stroke-dasharray: 5 6;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .flow-pulse {
+          animation: flowMove 1.8s linear infinite;
+        }
+      }
+      @keyframes flowMove {
+        to { stroke-dashoffset: -22; }
+      }
+    </style>
   </defs>
 
-  <rect width="840" height="300" rx="14" fill="#F8FAFC"/>
-  <rect width="840" height="300" rx="14" fill="url(#dotGridLight)"/>
-  <rect x="0.5" y="0.5" width="839" height="299" rx="13.5" fill="none" stroke="#CBD5E1"/>
-  <rect x="0" y="0" width="840" height="4" rx="2" fill="url(#accentBarLight)"/>
+  <!-- Canvas -->
+  <rect width="840" height="220" rx="12" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="839" height="219" rx="11.5" fill="none" stroke="#D0D7DE"/>
+  <rect x="12" y="0.5" width="816" height="3" rx="1.5" fill="url(#accentTopLight)"/>
 
-  <!-- Header icon (Heroicons-style magnifying glass) -->
-  <g transform="translate(36, 24)">
-    <rect x="0" y="0" width="44" height="44" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
-    <circle cx="20" cy="20" r="7.5" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M25.5 25.5 L31 31" fill="none" stroke="#0F766E" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Column 1 Header -->
+  <text x="22" y="25" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.06em" fill="#0369A1">7 CURATED DIRECTORIES</text>
+
+  <!-- Left Column: 7 Source Pills (x=22..176, y=36..200) -->
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="10.5" font-weight="500" fill="#1F2328">
+    <rect x="22" y="36" width="154" height="20" rx="5" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <circle cx="34" cy="46" r="2.5" fill="#0369A1"/>
+    <text x="44" y="49.5">MCP Official</text>
+
+    <rect x="22" y="60" width="154" height="20" rx="5" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <circle cx="34" cy="70" r="2.5" fill="#0369A1"/>
+    <text x="44" y="73.5">Awesome MCP</text>
+
+    <rect x="22" y="84" width="154" height="20" rx="5" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <circle cx="34" cy="94" r="2.5" fill="#0369A1"/>
+    <text x="44" y="97.5">Smithery</text>
+
+    <rect x="22" y="108" width="154" height="20" rx="5" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <circle cx="34" cy="118" r="2.5" fill="#0369A1"/>
+    <text x="44" y="121.5">Glama</text>
+
+    <rect x="22" y="132" width="154" height="20" rx="5" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <circle cx="34" cy="142" r="2.5" fill="#0369A1"/>
+    <text x="44" y="145.5">PulseMCP</text>
+
+    <rect x="22" y="156" width="154" height="20" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-dasharray="3 2"/>
+    <circle cx="34" cy="166" r="2.5" fill="#57606A"/>
+    <text x="44" y="169.5">Exa (opt.)</text>
+
+    <rect x="22" y="180" width="154" height="20" rx="5" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <circle cx="34" cy="190" r="2.5" fill="#0369A1"/>
+    <text x="44" y="193.5">mcpservers.org</text>
   </g>
 
-  <text x="94" y="43" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="700" fill="#0F172A">MCP Researcher</text>
-  <text x="94" y="63" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="13" fill="#334155">Discover, score, and compare MCP servers in offline HTML reports</text>
+  <!-- Converging Flow Lines: Left -> Center -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 176 46 C 214 46, 218 118, 250 118" stroke="#0369A1" stroke-opacity="0.35" stroke-width="1.3"/>
+    <path d="M 176 70 C 214 70, 218 118, 250 118" stroke="#0369A1" stroke-opacity="0.35" stroke-width="1.3"/>
+    <path d="M 176 94 C 214 94, 218 118, 250 118" stroke="#0369A1" stroke-opacity="0.35" stroke-width="1.3"/>
+    <path d="M 176 118 L 250 118" stroke="#0369A1" stroke-opacity="0.45" stroke-width="1.4"/>
+    <path d="M 176 142 C 214 142, 218 118, 250 118" stroke="#0369A1" stroke-opacity="0.35" stroke-width="1.3"/>
+    <path d="M 176 166 C 214 166, 218 118, 250 118" stroke="#57606A" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <path d="M 176 190 C 214 190, 218 118, 250 118" stroke="#0369A1" stroke-opacity="0.35" stroke-width="1.3"/>
 
-  <!-- Version pill -->
-  <rect x="652" y="28" width="152" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
-  <circle cx="668" cy="42" r="4" fill="#0F766E"/>
-  <text x="680" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1E293B">v0.1.2 · Agent Skill</text>
+    <!-- Subtle animated flow overlays -->
+    <path class="flow-pulse" d="M 176 46 C 214 46, 218 118, 250 118" stroke="#0369A1" stroke-opacity="0.7" stroke-width="1.3"/>
+    <path class="flow-pulse" d="M 176 118 L 250 118" stroke="#0369A1" stroke-opacity="0.8" stroke-width="1.4"/>
+    <path class="flow-pulse" d="M 176 190 C 214 190, 218 118, 250 118" stroke="#0369A1" stroke-opacity="0.7" stroke-width="1.3"/>
+  </g>
+  <polygon points="249,114 256,118 249,122" fill="#0369A1"/>
 
-  <!-- Card 1: 7 Sources Scanned -->
-  <g transform="translate(36, 86)">
-    <rect width="236" height="138" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
-    <g transform="translate(16, 14)">
-      <path d="M4 6h16M4 12h16M4 18h10" fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <text x="48" y="30" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700" fill="#0F172A">7 Sources Scanned</text>
-    <text x="16" y="54" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600" fill="#1E293B">Sweeps curated MCP directories:</text>
-    <text x="16" y="75" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#334155">• Official &amp; community lists</text>
-    <text x="16" y="92" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#334155">• Smithery, Glama &amp; PulseMCP</text>
-    <text x="16" y="109" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#334155">• Deduplicates matching tools</text>
-    <text x="16" y="126" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#334155">• Filters forks &amp; stale repos</text>
+  <!-- Column 2 Header -->
+  <text x="258" y="25" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.06em" fill="#0369A1">DEDUP &amp; SCORE 0–100</text>
+
+  <!-- Center Funnel Card (x=258..544, y=36..200) -->
+  <rect x="258" y="36" width="286" height="164" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/>
+  <circle cx="258" cy="118" r="3.5" fill="#0369A1" stroke="#FFFFFF" stroke-width="1.5"/>
+
+  <!-- Filter strip -->
+  <rect x="272" y="48" width="258" height="28" rx="6" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <path d="M 282 56 h 11 l -4.2 4.8 v 4.2 l -2.6 -1.3 v -2.9 z" fill="none" stroke="#0369A1" stroke-width="1.3" stroke-linejoin="round"/>
+  <text x="301" y="66" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="10.5">
+    <tspan font-weight="600" fill="#0369A1">Filter:</tspan>
+    <tspan font-weight="500" fill="#1F2328"> Dedup forks · Flag stale</tspan>
+  </text>
+
+  <!-- Quality Score Header & 100-pt Stacked Bar -->
+  <text x="272" y="94" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#57606A">Weighted Quality Rank (100 pts)</text>
+  <rect x="272" y="102" width="101" height="10" rx="3" fill="#0369A1"/>
+  <rect x="375" y="102" width="75" height="10" rx="3" fill="#047857"/>
+  <rect x="452" y="102" width="50" height="10" rx="3" fill="#0284C7"/>
+  <rect x="504" y="102" width="26" height="10" rx="3" fill="#0D9488"/>
+
+  <!-- 2x2 Scoring Weight Tiles -->
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
+    <rect x="272" y="122" width="125" height="28" rx="6" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="284" cy="136" r="3" fill="#0369A1"/>
+    <text x="294" y="140" font-size="11" font-weight="500" fill="#1F2328">Stars</text>
+    <text x="386" y="140" text-anchor="end" font-size="11.5" font-weight="700" fill="#0369A1">40</text>
+
+    <rect x="405" y="122" width="125" height="28" rx="6" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="417" cy="136" r="3" fill="#047857"/>
+    <text x="427" y="140" font-size="11" font-weight="500" fill="#1F2328">Fresh</text>
+    <text x="519" y="140" text-anchor="end" font-size="11.5" font-weight="700" fill="#047857">30</text>
+
+    <rect x="272" y="158" width="125" height="28" rx="6" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="284" cy="172" r="3" fill="#0284C7"/>
+    <text x="294" y="176" font-size="11" font-weight="500" fill="#1F2328">Installs</text>
+    <text x="386" y="176" text-anchor="end" font-size="11.5" font-weight="700" fill="#0369A1">20</text>
+
+    <rect x="405" y="158" width="125" height="28" rx="6" fill="#FFFFFF" stroke="#D0D7DE"/>
+    <circle cx="417" cy="172" r="3" fill="#0D9488"/>
+    <text x="427" y="176" font-size="11" font-weight="500" fill="#1F2328">Health</text>
+    <text x="519" y="176" text-anchor="end" font-size="11.5" font-weight="700" fill="#047857">10</text>
   </g>
 
-  <!-- Arrow 1 -->
-  <path d="M278 155 L296 155 M291 150 L297 155 L291 160" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <!-- Card 2: 0-100 Quality Score -->
-  <g transform="translate(302, 86)">
-    <rect width="236" height="138" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
-    <g transform="translate(16, 14)">
-      <path d="M4 18V12M10 18V6M16 18v-9M20 18H2" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <text x="48" y="30" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700" fill="#0F172A">0–100 Quality Score</text>
-    <text x="16" y="54" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600" fill="#1E293B">Ranks health &amp; adoption signals:</text>
-    <text x="16" y="75" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#334155">• Community traction &amp; stars</text>
-    <text x="16" y="92" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#334155">• Recent commit freshness</text>
-    <text x="16" y="109" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#334155">• Registry install volume</text>
-    <text x="16" y="126" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#334155">• Issue resolution rate</text>
+  <!-- Converging Flow Lines: Center -> Right -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 544 96 C 568 96, 572 118, 594 118" stroke="#047857" stroke-opacity="0.35" stroke-width="1.3"/>
+    <path d="M 544 118 L 594 118" stroke="#047857" stroke-opacity="0.5" stroke-width="1.5"/>
+    <path d="M 544 140 C 568 140, 572 118, 594 118" stroke="#047857" stroke-opacity="0.35" stroke-width="1.3"/>
+    <path class="flow-pulse" d="M 544 118 L 594 118" stroke="#047857" stroke-opacity="0.8" stroke-width="1.5"/>
   </g>
+  <polygon points="592,114 599,118 592,122" fill="#047857"/>
 
-  <!-- Arrow 2 -->
-  <path d="M544 155 L562 155 M557 150 L563 155 L557 160" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Column 3 Header -->
+  <text x="602" y="25" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.06em" fill="#047857">OFFLINE HTML OUTPUT</text>
 
-  <!-- Card 3: Offline HTML Dashboard -->
-  <g transform="translate(568, 86)">
-    <rect width="236" height="138" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
-    <g transform="translate(16, 14)">
-      <path d="M4 5a1 1 0 011-1h14a1 1 0 011 1v14a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 9h16M9 9v11" fill="none" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
-    <text x="48" y="30" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Offline HTML Dashboard</text>
-    <text x="16" y="54" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600" fill="#1E293B">Self-contained, shareable report:</text>
-    <text x="16" y="75" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#334155">• Executive digest &amp; deep dives</text>
-    <text x="16" y="92" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#334155">• Interactive charts &amp; tables</text>
-    <text x="16" y="109" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#334155">• Instant search, filter &amp; sort</text>
-    <text x="16" y="126" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11.5" fill="#334155">• Adapts to light &amp; dark mode</text>
-  </g>
+  <!-- Right Output Card (x=602..818, y=36..200) -->
+  <rect x="602" y="36" width="216" height="164" rx="10" fill="#F6F8FA" stroke="#047857" stroke-width="1.3"/>
+  <circle cx="602" cy="118" r="3.5" fill="#047857" stroke="#FFFFFF" stroke-width="1.5"/>
 
-  <!-- Footer bar: persistent rule memory -->
-  <rect x="36" y="242" width="768" height="38" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
-  <circle cx="56" cy="261" r="5" fill="#0F766E"/>
-  <text x="70" y="265" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600" fill="#0F172A">Persistent Rule Memory:</text>
-  <text x="220" y="265" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="12" fill="#334155">Retains your exclusions, scoring weights, and report preferences across every run</text>
+  <!-- Deliverable Header Tile -->
+  <rect x="616" y="48" width="188" height="48" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <path d="M 627 60 h 8 l 4 4 v 10 a 1 1 0 0 1 -1 1 h -11 a 1 1 0 0 1 -1 -1 v -13 a 1 1 0 0 1 1 -1 z" fill="none" stroke="#047857" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M 635 60 v 4 h 4" fill="none" stroke="#047857" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="647" y="68" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="700" fill="#1F2328">Digest / Deep-Dive HTML</text>
+  <text x="647" y="84" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="10" fill="#57606A">Self-contained single file</text>
+
+  <!-- Mini Report Preview Graphic -->
+  <rect x="616" y="104" width="188" height="48" rx="7" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <circle cx="628" cy="116" r="2" fill="#047857"/>
+  <rect x="635" y="113.5" width="84" height="5" rx="2.5" fill="#047857"/>
+  <circle cx="628" cy="128" r="2" fill="#0369A1"/>
+  <rect x="635" y="125.5" width="66" height="5" rx="2.5" fill="#0369A1"/>
+  <circle cx="628" cy="140" r="2" fill="#57606A"/>
+  <rect x="635" y="137.5" width="46" height="5" rx="2.5" fill="#D0D7DE"/>
+  <!-- Mini Canvas 2D chart ring -->
+  <circle cx="768" cy="128" r="13" fill="none" stroke="#D0D7DE" stroke-width="4"/>
+  <path d="M 768 115 A 13 13 0 0 1 781 128" fill="none" stroke="#047857" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 781 128 A 13 13 0 0 1 763 140" fill="none" stroke="#0369A1" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Bottom Spec Pill -->
+  <rect x="616" y="160" width="188" height="28" rx="6" fill="#FFFFFF" stroke="#047857" stroke-opacity="0.55"/>
+  <text x="710" y="177.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#047857">Zero-CDN · Canvas 2D · MOC.md</text>
 </svg>
